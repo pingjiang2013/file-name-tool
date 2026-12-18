@@ -14,6 +14,20 @@
 
 改名无法自动撤销，处理重要文件前请先备份。
 
+## 下载
+
+在 [Releases 页面](https://github.com/pingjiang2013/file-name-tool/releases/latest)下载，无需安装 Python。
+
+### Windows
+
+下载 `FileNameTool.exe`，双击即可运行（适用于 64 位 Windows）。程序没有数字签名，首次运行时 Windows 可能会弹出 SmartScreen 提示。
+
+### Mac
+
+下载 `FileNameTool.dmg`，打开后把“文件名工具”拖到“应用程序”文件夹（适用于搭载 Apple 芯片的 Mac，macOS 11 或更高版本）。
+
+程序没有经过 Apple 公证，首次打开时会被 macOS 拦截。请先双击打开一次并关闭提示，再到“系统设置”→“隐私与安全性”，在页面下方点按“仍要打开”，然后输入密码确认。以后就可以正常打开。
+
 ## 从源代码运行
 
 先安装 [uv](https://docs.astral.sh/uv/)，首次运行时它会自动下载 Python 和所需的库（这一步需要联网）。然后在 Windows 上双击 `file-renaming-tool-gui.cmd`，或者运行：
