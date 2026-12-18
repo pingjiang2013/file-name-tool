@@ -1,0 +1,12 @@
+# Settings for build_app.sh (Mac .dmg) and build_exe.ps1 (Windows .exe); the keys
+# are described in app_config.py.
+name = "FileNameTool"
+title = "文件名工具"
+main = "file-renaming-tool-gui.py"
+bundle_id = "io.github.pingjiang2013.file-name-tool"
+icon_ico = "file-renaming-tool.ico"
+icon_png = "file-renaming-tool.png"
+data = ["file-renaming-tool.ico", "file-renaming-tool.png", "file-renaming-tool.py"]
+collect_data = ["customtkinter"]
+# file-renaming-tool.py is loaded by path, so PyInstaller does not see what it imports.
+hidden_imports = ["argparse"]
